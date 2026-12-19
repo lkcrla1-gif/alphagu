@@ -2,9 +2,10 @@
   "on": true,
   "speed": 45,
   "items": [
-    { "text": "김포에서 당구 한 게임, 각구목당구장", "ad": true },
-    { "text": "동탄호수공원 감성곱창 본점 · 산척동 · 예약 031-378-0792", "link": "https://lkcrla1-gif.github.io/gamseong-gopchang/", "ad": true },
-    { "text": "UNIQZE 유니크제 맥세이프 카드지갑 · 눌러서 구경하기", "link": "https://naver.me/GwfiXqEL", "ad": true },
-    { "text": "당구대 짧은 쪽에서 전체가 보이게 찍으면 가장 정확해요" }
+    { "text": "당구 길이 보인다, 알파구", "sub": "사진 한 장이면 두께·당점까지 바로", "image": "alphagu.jpg", "color": "#a87a2c" },
+    { "text": "김포 각구목당구장", "sub": "김포에서 당구 한 게임", "image": "ball.jpg", "color": "#1d4f9e", "ad": true },
+    { "text": "동탄호수공원 감성곱창 본점", "sub": "산척동 · 예약 031-378-0792", "image": "gopchang.jpg", "color": "#7a2d16", "link": "https://lkcrla1-gif.github.io/gamseong-gopchang/", "ad": true },
+    { "text": "유니크제 맥세이프 카드지갑", "sub": "UNIQZE · 눌러서 구경하기", "image": "wallet.jpg", "color": "#1a5c3f", "link": "https://naver.me/GwfiXqEL", "ad": true },
+    { "text": "당구대 짧은 쪽에서 찍으세요", "sub": "전체가 보이게 찍으면 가장 정확해요" }
   ]
 }
